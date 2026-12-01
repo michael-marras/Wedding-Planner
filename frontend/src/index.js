@@ -1,3 +1,9 @@
+/**
+ * TODO: Describe this entry-point module.
+ *
+ * @module index
+ */
+
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import reportWebVitals from './reportWebVitals';
@@ -6,9 +12,7 @@ import LoginPage from './pages/LoginPage.js';
 import CreateAccountPage from './pages/CreateAccountPage.js';
 import ProfilePage from './pages/ProfilePage.js';
 import { AuthProvider } from './context/Context.js';
-
 import { createBrowserRouter, RouterProvider } from 'react-router';
-
 
 const router = createBrowserRouter([
   {

@@ -1,6 +1,19 @@
+/**
+ * TODO: Describe this account creation module.
+ *
+ * @module CreateAccount
+ */
+
+
 import { useNavigate } from "react-router";
 import { useState } from "react";
 
+/**
+ * TODO: Describe the CreateAccount component.
+ *
+ * @component
+ * @returns {React.ReactElement} TODO: Describe the rendered account form.
+ */
 export default function CreateAccount() {
     const [username, setUsername] = useState('');
     const [password, setPassword] = useState('');
@@ -10,6 +23,11 @@ export default function CreateAccount() {
 
     const navigate = useNavigate();
 
+    /**
+     * TODO: Describe this form validation function.
+     *
+     * @returns {boolean} TODO: Describe whether the form is valid.
+     */
     const validateForm = () => {
         if (!username || !password) {
             setError('Username and password are required');
@@ -25,6 +43,12 @@ export default function CreateAccount() {
         return true;
     };
 
+    /**
+     * TODO: Describe this account submission handler.
+     *
+     * @param {React.FormEvent} e TODO: Describe the form submit event.
+     * @returns {Promise<void>}
+     */
     const handleSubmit = async (e) => {
         e.preventDefault();
         if (!validateForm()) return;

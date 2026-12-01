@@ -1,11 +1,11 @@
 {
   "0": "main.py",
   "1": "package.json",
-  "2": "index.js",
+  "2": "HomePage.js",
   "3": "Header.js",
   "4": "eslint",
-  "5": "steps",
+  "5": "copilot-instructions.md",
   "6": "manifest.json",
   "7": "Wedding-Planner",
-  "8": "scripts"
+  "8": "Context.js"
 }
