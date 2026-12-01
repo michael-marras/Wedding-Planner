@@ -1,6 +1,33 @@
+/**
+ * TODO: Describe this invite list module.
+ *
+ * @module InviteList
+ */
+
 import { useState } from "react";
 import { useAuth } from "../context/Context";
 
+/**
+ * TODO: Describe an invite record.
+ *
+ * @typedef {Object} InviteRecord
+ * @property {string} name
+ * @property {string} email
+ * @property {string} phone
+ * @property {string} plusOne
+ * @property {string} plusOneEmail
+ * @property {string} plusOnePhone
+ * @property {string} rsvp
+ */
+
+/**
+ * TODO: Describe the InviteListItem component.
+ *
+ * @component
+ * @param {Object} props
+ * @param {InviteRecord} props.invite TODO: Describe the invite record.
+ * @returns {import("react").ReactElement} TODO: Describe the rendered table row.
+ */
 function InviteListItem({ invite }) {
     return (
         <tr>
@@ -15,6 +42,14 @@ function InviteListItem({ invite }) {
     );
 }
 
+/**
+ * TODO: Describe the InviteList component.
+ *
+ * @component
+ * @param {Object} props
+ * @param {InviteRecord[]} props.invites TODO: Describe the invite records.
+ * @returns {import("react").ReactElement} TODO: Describe the rendered invite table.
+ */
 export default function InviteList({ invites }) {
     return (
         <div>

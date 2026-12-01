@@ -1,7 +1,19 @@
+/**
+ * TODO: Describe this widget edit options module.
+ *
+ * @module WidgetEditOptions
+ */
+
 import { useState } from "react"
 import { useAuth } from "../context/Context";
 import { useNavigate } from 'react-router';
 
+/**
+ * TODO: Describe the budget edit component.
+ *
+ * @component
+ * @returns {React.ReactElement} TODO: Describe the rendered budget form.
+ */
 export function BudgetEditOptions() {
     const [budget, setBudget] = useState();
     const [spent, setSpent] = useState();
@@ -10,6 +22,12 @@ export function BudgetEditOptions() {
     const navigate = useNavigate();
     const { login } = useAuth();
 
+    /**
+     * TODO: Describe this budget submission handler.
+     *
+     * @param {React.FormEvent} e TODO: Describe the form submit event.
+     * @returns {Promise<void>}
+     */
     const handleSubmit = async (e) => {
         e.preventDefault();
         console.log({ budget: Number(budget), spent: Number(spent) });
@@ -78,6 +96,12 @@ export function BudgetEditOptions() {
     )
 }
 
+/**
+ * TODO: Describe the invite list edit component.
+ *
+ * @component
+ * @returns {React.ReactElement} TODO: Describe the rendered invite form.
+ */
 export function InviteListEditOptions() {
     const { updateInvites } = useAuth();
     const { user } = useAuth();
@@ -94,11 +118,22 @@ export function InviteListEditOptions() {
         rsvp: "",
     });
 
+    /**
+     * TODO: Describe this invite input change handler.
+     *
+     * @param {React.ChangeEvent<HTMLInputElement>} e TODO: Describe the input change event.
+     * @returns {void}
+     */
     const handleInputChange = (e) => {
         const { name, value } = e.target;
         setNewInvite({ ...newInvite, [name]: value });
     };
 
+    /**
+     * TODO: Describe this invite submission function.
+     *
+     * @returns {Promise<void>}
+     */
     const addInvite = async () => {
         if (!user) {
             navigate("/login");

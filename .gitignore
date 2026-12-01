@@ -7,6 +7,7 @@
 
 # testing
 /frontend/coverage
+/frontend/spec/
 
 # production
 /frontend/build

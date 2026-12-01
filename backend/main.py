@@ -120,13 +120,6 @@ def get_current_user(payload: dict = Depends(verify_token), db: Session = Depend
         raise HTTPException(status_code=404, detail="User not found")
     return user
 
-class UserOut(BaseModel):
-    username: str
-    budget: int
-    spent: int
-    invites: list[InviteOut]
-    model_config = ConfigDict(from_attributes=True)
-
 class InviteCreate(BaseModel):
     name: str 
     email: str | None = None
@@ -139,14 +132,20 @@ class InviteCreate(BaseModel):
 class InviteOut(InviteCreate):
     id: int
     model_config = ConfigDict(from_attributes=True)
+class UserOut(BaseModel):
+    username: str
+    budget: int
+    spent: int
+    invites: list[InviteOut]
+    model_config = ConfigDict(from_attributes=True)
 
 @app.get("/get-user", response_model=UserOut)
 def read_user(user: User = Depends(get_current_user)):
     return user
 
 class BudgetUpdate(BaseModel):
-    budget: int | None = None
-    spent: int | None = None
+    budget: float | None = None
+    spent: float | None = None
 
 @app.patch("/update-budget")
 def update_user_budget(
