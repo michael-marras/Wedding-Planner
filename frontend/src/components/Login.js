@@ -1,7 +1,19 @@
+/**
+ * TODO: Describe this login module.
+ *
+ * @module Login
+ */
+
 import { useNavigate } from "react-router";
 import { useState } from "react";
 import { useAuth, dummyUser } from "../context/Context";
 
+/**
+ * TODO: Describe the Login component.
+ *
+ * @component
+ * @returns {React.ReactElement} TODO: Describe the rendered login form.
+ */
 export default function Login() {
     const [username, setUsername] = useState('');
     const [password, setPassword] = useState('');
@@ -11,6 +23,11 @@ export default function Login() {
     const navigate = useNavigate();
     const { login } = useAuth();
 
+    /**
+     * TODO: Describe this form validation function.
+     *
+     * @returns {boolean} TODO: Describe whether the form is valid.
+     */
     const validateForm = () => {
         if (!username || !password) {
             setError('Username and password are required');
@@ -20,6 +37,12 @@ export default function Login() {
         return true;
     };
 
+    /**
+     * TODO: Describe this login submission handler.
+     *
+     * @param {React.FormEvent} e TODO: Describe the form submit event.
+     * @returns {Promise<void>}
+     */
     const handleSubmit = async (e) => {
         e.preventDefault();
         if(!validateForm()) return;

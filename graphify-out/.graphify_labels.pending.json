@@ -1,11 +1,17 @@
 {
   "0": "main.py",
   "1": "package.json",
-  "2": "index.js",
+  "2": "HomePage.js",
   "3": "Header.js",
   "4": "eslint",
-  "5": "steps",
+  "5": "Repository guidance",
   "6": "manifest.json",
   "7": "Wedding-Planner",
-  "8": "scripts"
+  "8": "Context.js",
+  "9": "react",
+  "10": "scripts",
+  "11": "python.instructions.md",
+  "12": "react.instructions.md",
+  "13": "sqlite.instructions.md",
+  "14": "testing.instructions.md"
 }
