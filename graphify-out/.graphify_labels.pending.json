@@ -4,8 +4,14 @@
   "2": "HomePage.js",
   "3": "Header.js",
   "4": "eslint",
-  "5": "copilot-instructions.md",
+  "5": "Repository guidance",
   "6": "manifest.json",
   "7": "Wedding-Planner",
-  "8": "Context.js"
+  "8": "Context.js",
+  "9": "react",
+  "10": "scripts",
+  "11": "python.instructions.md",
+  "12": "react.instructions.md",
+  "13": "sqlite.instructions.md",
+  "14": "testing.instructions.md"
 }
